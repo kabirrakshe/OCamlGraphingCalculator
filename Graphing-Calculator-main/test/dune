@@ -1,0 +1,5 @@
+(test
+ (name test_FinalProject)
+ (libraries ounit2 FinalProject)
+ (deps (glob_files_rec ../data/*))
+)

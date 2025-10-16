@@ -1,0 +1,77 @@
+commit 8c29d9b4f64c72ba824c04a724892b1dcc469d48
+Author: Parsa Tehranipoor <pt427@cornell.edu>
+Date:   Fri Mar 28 20:12:31 2025 -0400
+
+    Added Documentation, the INSTALL.md file, testing, and minor bug fixes in the driver file code
+
+commit 22e939679538870ce6d837ee2c63a184bc9ad4bf
+Author: Kabir Rakshe <krr72@cornell.edu>
+Date:   Wed Mar 26 22:48:07 2025 -0400
+
+    Implement Writing Barebones comments and some Graphing Functionality
+    - Some rudimentary comments for what each function does
+    - Grapher that graphs the equation in Quadrant 1 for values from 1 to 10
+    - Added interface comments for EquationTree
+
+commit c213c1fb727fed0e5e19f3b10a224670fa9c5b35
+Author: Kabir Rakshe <krr72@cornell.edu>
+Date:   Tue Mar 25 20:37:04 2025 -0400
+
+    Implement Refactoring
+    - Deleted Extra Comments
+    - Made some refactoring adjustments
+
+commit 403e725803e03338689666198428918186e8343d
+Author: Kabir Rakshe <krr72@cornell.edu>
+Date:   Tue Mar 25 19:22:13 2025 -0400
+
+    Implement Fully Functional Parser for Equations on User Input
+    - Parses functions that the user enters and formats them in a binary tree
+    - Evaluates tree at specific variables to generate a flaot output
+
+commit 53abfbae9a8ca51fa600ab492a1e48aa64cb941a
+Author: Kabir Rakshe <krr72@cornell.edu>
+Date:   Tue Mar 25 03:58:51 2025 -0400
+
+    Implemented Partial Driver Program
+    - Added parsing for operations and incomplete parsing for parentheses
+    - Added Functions to create trees and leaves from string, tree inputs
+    - Added filtering mechanism to parse viable operations
+    - Added function to identify whether a string is x or a constant
+    - Added some functions to mli for equationtree
+
+commit 483efd63e17e335d047b252e109b36e0726b0779
+Author: Kabir Rakshe <krr72@cornell.edu>
+Date:   Fri Mar 21 10:22:24 2025 -0400
+
+    Implement Binary Tree Format for Storing Function
+    - Made equationTree interface with Nodes as Operators and Leaves as Values
+    - Created Variant Type for Terms that represent x and constants
+    - Created Functions to evaluate the equation Tree and print it
+
+commit 38514c4595ffad818a91178825a1ffe53227b6f4
+Author: Parsa Tehranipoor <pt427@cornell.edu>
+Date:   Mon Mar 10 00:51:31 2025 -0400
+
+    Added my name and netid to README file
+
+commit 1d92ce0b27013d1912aa526e01fcf43bda8842ee
+Author: Frank <fj77@cornell.edu>
+Date:   Sun Mar 9 22:51:07 2025 -0400
+
+    Update README.md
+    
+    Added name
+
+commit ec7fe08785379c0489d7f41c833b004f246b761c
+Author: Kabir Rakshe <krr72@cornell.edu>
+Date:   Sat Mar 8 16:51:17 2025 -0500
+
+    Added Author (Kabir) to README
+    - Also added readme file
+
+commit 84eec46e9c08769f462b607f104ac1961302e7d7
+Author: Kabir Rakshe <krr72@cornell.edu>
+Date:   Fri Mar 7 18:10:21 2025 -0500
+
+    Initial Commit
